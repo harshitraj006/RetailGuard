@@ -1,0 +1,23 @@
+{
+    "app_title": "RetailGuard",
+    "nav_dashboard": "Dashboard",
+    "nav_inventory": "Inventory",
+    "nav_pos": "Point of Sale",
+    "insights_title": "Smart Insights",
+    "today_sales": "Today's Sales",
+    "stock_shortage": "Stock Shortage",
+    "payment_mismatch": "Payment Mismatch",
+    "sales_anomaly": "Sales Anomaly",
+    "add_item": "Add Item",
+    "item_name": "Item Name",
+    "stock": "Stock",
+    "price": "Price",
+    "reorder_level": "Reorder Level",
+    "save": "Save Item",
+    "total": "Total",
+    "expected_amt": "Expected Amount",
+    "received_amt": "Received Amount",
+    "pay_upi": "Simulate UPI Payment",
+    "pay_cash": "Cash Payment",
+    "generate_bill": "Generate Bill"
+}

@@ -1,0 +1,23 @@
+{
+    "app_title": "RetailGuard",
+    "nav_dashboard": "डैशबोर्ड",
+    "nav_inventory": "स्टॉक / इन्वेंट्री",
+    "nav_pos": "बिक्री (POS)",
+    "insights_title": "स्मार्ट अलर्ट",
+    "today_sales": "आज की बिक्री",
+    "stock_shortage": "स्टॉक की कमी",
+    "payment_mismatch": "भुगतान असंतुलन",
+    "sales_anomaly": "बिक्री में असामान्यता",
+    "add_item": "आइटम जोड़ें",
+    "item_name": "आइटम का नाम",
+    "stock": "स्टॉक",
+    "price": "कीमत",
+    "reorder_level": "न्यूनतम स्टॉक",
+    "save": "सेव करें",
+    "total": "कुल राशि",
+    "expected_amt": "अपेक्षित राशि",
+    "received_amt": "प्राप्त राशि",
+    "pay_upi": "UPI भुगतान (सिम्युलेट)",
+    "pay_cash": "नकद भुगतान",
+    "generate_bill": "बिल बनाएं"
+}

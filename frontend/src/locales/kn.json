@@ -1,0 +1,23 @@
+{
+    "app_title": "RetailGuard",
+    "nav_dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "nav_inventory": "ದಾಸ್ತಾನು",
+    "nav_pos": "ಮಾರಾಟ (POS)",
+    "insights_title": "ಸ್ಮಾರ್ಟ್ ಎಚ್ಚರಿಕೆಗಳು",
+    "today_sales": "ಇಂದಿನ ಮಾರಾಟ",
+    "stock_shortage": "ದಾಸ್ತಾನು ಕೊರತೆ",
+    "payment_mismatch": "ಪಾವತಿ ವ್ಯತ್ಯಾಸ",
+    "sales_anomaly": "ಬೆಳವಣಿಗೆಯಲ್ಲಿ ಅಸಹಜತೆ",
+    "add_item": "ವಸ್ತು ಸೇರಿಸಿ",
+    "item_name": "ವಸ್ತುವಿನ ಹೆಸರು",
+    "stock": "ದಾಸ್ತಾನು",
+    "price": "ಬೆಲೆ",
+    "reorder_level": "ಕನಿಷ್ಟ ದಾಸ್ತಾನು",
+    "save": "ಉಳಿಸಿ",
+    "total": "ಒಟ್ಟು",
+    "expected_amt": "ನಿರೀಕ್ಷಿತ ಮೊತ್ತ",
+    "received_amt": "ಸ್ವೀಕರಿಸಿದ ಮೊತ್ತ",
+    "pay_upi": "UPI ಪಾವತಿ (ಸಿಮ್ಯುಲೇಟ್)",
+    "pay_cash": "ನಗದು ಪಾವತಿ",
+    "generate_bill": "ಬಿಲ್ ರಚಿಸಿ"
+}
